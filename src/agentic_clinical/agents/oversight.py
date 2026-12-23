@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : src/agentic_clinical/agents/oversight.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Oversight meta-agent: fights oversight fatigue.
 
 Agents escalate defensively; if every alert reaches a human, reviews become
