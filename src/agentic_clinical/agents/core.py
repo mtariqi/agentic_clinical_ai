@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : src/agentic_clinical/agents/core.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Agent runtime: perceive -> screen -> plan -> authorize -> act -> reflect.
 
 Agents never call tools directly. Every proposed action passes through:

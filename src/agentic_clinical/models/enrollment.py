@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : src/agentic_clinical/models/enrollment.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Predictive Enrollment Intelligence.
 
 For each country:

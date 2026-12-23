@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : src/agentic_clinical/agents/memory.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Institutional memory: every agent records what it did, what it learned and
 what it deferred, building a collective memory across runs.
 

@@ -1,6 +1,11 @@
-# =============================================================================
-# Agentic Clinical AI - Snakemake workflow
-# =============================================================================
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : Snakefile
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 #   generate -> validate -> features -> surveillance ─┐
 #                       └─> forecast ─────────────────┴─> agents -> oversight
 #                                                         agents -> verify_audit

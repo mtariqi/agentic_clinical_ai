@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : agentic_clinical_ai
+# File        : src/agentic_clinical/models/surveillance.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Clinical Data Surveillance: explainable, multivariate site-risk scoring.
 
 Small sites produce noisy KRIs, so each z-score is shrunk toward zero with a
